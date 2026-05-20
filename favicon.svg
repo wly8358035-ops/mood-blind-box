@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="45" fill="#FFE4D6"/>
+  <ellipse cx="50" cy="55" rx="35" ry="25" fill="#FF9B7B"/>
+  <ellipse cx="50" cy="50" rx="35" ry="25" fill="#FFD4C4"/>
+  <text x="50" y="60" font-size="30" text-anchor="middle">🍱</text>
+</svg>
